@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "categoria": "tecnologia",
+    "nombre": "Auriculares inalámbricos",
+    "descripcion": "Sonido nítido y almohadillas acolchadas.",
+    "precio": 45990,
+    "imagen": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80",
+    "alt": "Auriculares inalámbricos negros"
+  },
+  {
+    "id": 2,
+    "categoria": "tecnologia",
+    "nombre": "Notebook 14 pulgadas",
+    "descripcion": "Equipo liviano para estudio y trabajo.",
+    "precio": 649900,
+    "imagen": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=800&q=80",
+    "alt": "Notebook abierta sobre una mesa"
+  },
+  {
+    "id": 3,
+    "categoria": "tecnologia",
+    "nombre": "Reloj inteligente",
+    "descripcion": "Registro de actividad y notificaciones.",
+    "precio": 89990,
+    "imagen": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80",
+    "alt": "Reloj inteligente con correa clara"
+  },
+  {
+    "id": 4,
+    "categoria": "tecnologia",
+    "nombre": "Parlante portátil",
+    "descripcion": "Conexión Bluetooth y batería recargable.",
+    "precio": 57990,
+    "imagen": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=800&q=80",
+    "alt": "Parlante portátil negro"
+  },
+  {
+    "id": 5,
+    "categoria": "hogar",
+    "nombre": "Lámpara de mesa",
+    "descripcion": "Pantalla orientable y base de madera.",
+    "precio": 38900,
+    "imagen": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=80",
+    "alt": "Lámpara de mesa encendida"
+  },
+  {
+    "id": 6,
+    "categoria": "hogar",
+    "nombre": "Almohadón tejido",
+    "descripcion": "Funda lavable de algodón.",
+    "precio": 19900,
+    "imagen": "https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=800&q=80",
+    "alt": "Almohadón tejido sobre un sillón"
+  },
+  {
+    "id": 7,
+    "categoria": "hogar",
+    "nombre": "Florero de cerámica",
+    "descripcion": "Acabado mate para flores secas o frescas.",
+    "precio": 24900,
+    "imagen": "https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=800&q=80",
+    "alt": "Florero de cerámica en una sala"
+  },
+  {
+    "id": 8,
+    "categoria": "hogar",
+    "nombre": "Canasto organizador",
+    "descripcion": "Fibra natural con asas laterales.",
+    "precio": 32900,
+    "imagen": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=80",
+    "alt": "Canasto de fibra natural"
+  },
+  {
+    "id": 9,
+    "categoria": "cocina",
+    "nombre": "Cafetera de filtro",
+    "descripcion": "Jarra de vidrio para seis tazas.",
+    "precio": 74900,
+    "imagen": "https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?auto=format&fit=crop&w=800&q=80",
+    "alt": "Cafetera de filtro con taza"
+  },
+  {
+    "id": 10,
+    "categoria": "cocina",
+    "nombre": "Cuchillo de chef",
+    "descripcion": "Hoja de acero inoxidable de 20 cm.",
+    "precio": 28900,
+    "imagen": "https://images.unsplash.com/photo-1593618998160-e34014e67546?auto=format&fit=crop&w=800&q=80",
+    "alt": "Cuchillo de cocina sobre una tabla"
+  },
+  {
+    "id": 11,
+    "categoria": "cocina",
+    "nombre": "Taza de cerámica",
+    "descripcion": "Capacidad de 350 ml y asa amplia.",
+    "precio": 12900,
+    "imagen": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=800&q=80",
+    "alt": "Taza de cerámica sobre una mesa"
+  },
+  {
+    "id": 12,
+    "categoria": "cocina",
+    "nombre": "Sartén antiadherente",
+    "descripcion": "Diámetro de 24 cm y mango térmico.",
+    "precio": 46900,
+    "imagen": "https://images.unsplash.com/photo-1584990347449-39b4e2fe89a3?auto=format&fit=crop&w=800&q=80",
+    "alt": "Sartén sobre una cocina"
+  },
+  {
+    "id": 13,
+    "categoria": "libreria",
+    "nombre": "Cuaderno anillado",
+    "descripcion": "Ochenta hojas rayadas y tapa dura.",
+    "precio": 8900,
+    "imagen": "https://images.unsplash.com/photo-1531346878377-a5be20888e57?auto=format&fit=crop&w=800&q=80",
+    "alt": "Cuaderno anillado abierto"
+  },
+  {
+    "id": 14,
+    "categoria": "libreria",
+    "nombre": "Set de lapiceras",
+    "descripcion": "Cuatro colores de trazo fino.",
+    "precio": 7200,
+    "imagen": "https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?auto=format&fit=crop&w=800&q=80",
+    "alt": "Lapiceras de distintos colores"
+  },
+  {
+    "id": 15,
+    "categoria": "libreria",
+    "nombre": "Mochila urbana",
+    "descripcion": "Compartimento acolchado y bolsillo frontal.",
+    "precio": 59900,
+    "imagen": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80",
+    "alt": "Mochila urbana de tela"
+  },
+  {
+    "id": 16,
+    "categoria": "libreria",
+    "nombre": "Organizador de escritorio",
+    "descripcion": "Bandejas para papeles y útiles.",
+    "precio": 21900,
+    "imagen": "https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=800&q=80",
+    "alt": "Escritorio ordenado con útiles"
+  },
+  {
+    "id": 17,
+    "categoria": "deporte",
+    "nombre": "Colchoneta de yoga",
+    "descripcion": "Superficie antideslizante de 6 mm.",
+    "precio": 34900,
+    "imagen": "https://images.unsplash.com/photo-1599447421416-3414500d18a5?auto=format&fit=crop&w=800&q=80",
+    "alt": "Colchoneta de yoga extendida"
+  },
+  {
+    "id": 18,
+    "categoria": "deporte",
+    "nombre": "Par de mancuernas",
+    "descripcion": "Dos mancuernas recubiertas de 3 kg.",
+    "precio": 39900,
+    "imagen": "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=800&q=80",
+    "alt": "Mancuernas para entrenamiento"
+  },
+  {
+    "id": 19,
+    "categoria": "deporte",
+    "nombre": "Botella térmica",
+    "descripcion": "Acero inoxidable y capacidad de 750 ml.",
+    "precio": 27900,
+    "imagen": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=800&q=80",
+    "alt": "Botella térmica reutilizable"
+  },
+  {
+    "id": 20,
+    "categoria": "deporte",
+    "nombre": "Zapatillas de running",
+    "descripcion": "Capellada respirable y suela liviana.",
+    "precio": 94900,
+    "imagen": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "alt": "Zapatilla deportiva de running"
+  }
+]
