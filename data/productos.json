@@ -104,8 +104,8 @@
     "nombre": "Sartén antiadherente",
     "descripcion": "Diámetro de 24 cm y mango térmico.",
     "precio": 46900,
-    "imagen": "https://images.unsplash.com/photo-1584990347449-39b4e2fe89a3?auto=format&fit=crop&w=800&q=80",
-    "alt": "Sartén sobre una cocina"
+    "imagen": "../assets/img/sarten-antiadherente.jpg",
+    "alt": "Sartén negra con mango vista desde arriba"
   },
   {
     "id": 13,

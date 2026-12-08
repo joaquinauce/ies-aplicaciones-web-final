@@ -199,6 +199,31 @@ a {
   --bs-btn-hover-border-color: var(--color-primary);
 }
 
+[data-theme="oscuro"] .btn-primary,
+[data-theme="oscuro"] .btn-outline-primary {
+  --bs-btn-hover-color: var(--color-background);
+  --bs-btn-active-color: var(--color-background);
+}
+
+[data-theme="oscuro"] .btn-primary {
+  --bs-btn-color: var(--color-background);
+}
+
+[data-theme="oscuro"] .btn-outline-primary {
+  --bs-btn-active-bg: var(--color-primary);
+  --bs-btn-active-border-color: var(--color-primary);
+}
+
+[data-theme="oscuro"] .btn-outline-secondary {
+  --bs-btn-color: var(--color-muted);
+  --bs-btn-border-color: var(--color-muted);
+}
+
+[data-theme="oscuro"] .btn-outline-danger {
+  --bs-btn-color: #f0808b;
+  --bs-btn-border-color: #f0808b;
+}
+
 .form-card,
 .cart-panel {
   max-width: 720px;
