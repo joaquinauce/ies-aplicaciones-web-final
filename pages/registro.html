@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Raíz | Registro</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="../css/styles.css">
+  </head>
+  <body data-root=".." data-page="registro">
+    <div id="navbar-container"></div>
+    <main class="container py-5">
+      <section class="form-card" aria-labelledby="register-title">
+        <h1 id="register-title" class="page-title mb-4">Crear cuenta</h1>
+        <div id="form-message" aria-live="polite"></div>
+        <form id="register-form" novalidate>
+          <div class="row">
+            <div class="col-md-6 mb-3">
+              <label class="form-label" for="nombre">Nombre</label>
+              <input class="form-control" id="nombre" name="nombre" type="text" autocomplete="given-name" required>
+              <div class="invalid-feedback"></div>
+            </div>
+            <div class="col-md-6 mb-3">
+              <label class="form-label" for="apellido">Apellido</label>
+              <input class="form-control" id="apellido" name="apellido" type="text" autocomplete="family-name" required>
+              <div class="invalid-feedback"></div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-md-7 mb-3">
+              <label class="form-label" for="registro-email">Email</label>
+              <input class="form-control" id="registro-email" name="email" type="email" autocomplete="email" required>
+              <div class="invalid-feedback"></div>
+            </div>
+            <div class="col-md-5 mb-3">
+              <label class="form-label" for="telefono">Teléfono</label>
+              <input class="form-control" id="telefono" name="telefono" type="tel" autocomplete="tel" inputmode="numeric" required>
+              <div class="invalid-feedback"></div>
+            </div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label" for="domicilio">Domicilio</label>
+            <input class="form-control" id="domicilio" name="domicilio" type="text" autocomplete="street-address" required>
+            <div class="invalid-feedback"></div>
+          </div>
+          <div class="row">
+            <div class="col-md-5 mb-3">
+              <label class="form-label" for="ciudad">Ciudad</label>
+              <input class="form-control" id="ciudad" name="ciudad" type="text" autocomplete="address-level2" required>
+              <div class="invalid-feedback"></div>
+            </div>
+            <div class="col-md-4 mb-3">
+              <label class="form-label" for="provincia">Provincia</label>
+              <input class="form-control" id="provincia" name="provincia" type="text" autocomplete="address-level1" required>
+              <div class="invalid-feedback"></div>
+            </div>
+            <div class="col-md-3 mb-3">
+              <label class="form-label" for="codigo-postal">Código postal</label>
+              <input class="form-control" id="codigo-postal" name="codigoPostal" type="text" autocomplete="postal-code" required>
+              <div class="invalid-feedback"></div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-md-6 mb-3">
+              <label class="form-label" for="registro-password">Contraseña</label>
+              <input class="form-control" id="registro-password" name="password" type="password" autocomplete="new-password" required>
+              <div class="invalid-feedback"></div>
+            </div>
+            <div class="col-md-6 mb-4">
+              <label class="form-label" for="confirmar-password">Repetir contraseña</label>
+              <input class="form-control" id="confirmar-password" name="confirmarPassword" type="password" autocomplete="new-password" required>
+              <div class="invalid-feedback"></div>
+            </div>
+          </div>
+          <button class="btn btn-primary w-100" type="submit">Registrarme</button>
+        </form>
+        <p class="mt-4 mb-0">¿Ya tenés cuenta? <a href="login.html">Ingresá</a></p>
+      </section>
+    </main>
+    <div id="footer-container"></div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="../js/preferencias.js"></script>
+    <script src="../js/carrito.js"></script>
+    <script src="../js/navbar.js"></script>
+    <script src="../js/footer.js"></script>
+    <script src="../js/auth.js"></script>
+  </body>
+</html>
