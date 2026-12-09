@@ -12,8 +12,10 @@
     <main class="container py-5">
       <section class="cart-panel" aria-labelledby="cart-title">
         <h1 id="cart-title" class="page-title mb-4">Carrito</h1>
+        <div id="cart-message" role="status" tabindex="-1"></div>
         <div id="cart-items" aria-live="polite"></div>
         <div id="cart-summary" class="cart-summary" aria-live="polite"></div>
+        <button id="checkout-button" class="btn btn-primary mt-3" type="button" hidden>Finalizar compra</button>
       </section>
     </main>
     <div id="footer-container"></div>

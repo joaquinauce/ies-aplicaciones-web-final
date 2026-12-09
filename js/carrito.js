@@ -76,6 +76,22 @@ function eliminarDelCarrito(id) {
   mostrarCarrito();
 }
 
+function finalizarCompra() {
+  if (obtenerCarrito().length === 0) {
+    return;
+  }
+
+  guardarCarrito([]);
+  mostrarCarrito();
+
+  document.getElementById("cart-title").textContent = "Compra confirmada";
+
+  var mensaje = document.getElementById("cart-message");
+  mensaje.classList.add("alert", "alert-success");
+  mensaje.textContent = "La compra se realizó con éxito";
+  mensaje.focus();
+}
+
 function formatearPrecio(valor) {
   return new Intl.NumberFormat("es-AR", {
     style: "currency",
@@ -93,14 +109,14 @@ function mostrarCarrito() {
   }
 
   var carrito = obtenerCarrito();
+  document.getElementById("checkout-button").hidden = carrito.length === 0;
+  contenedor.innerHTML = "";
 
   if (carrito.length === 0) {
-    contenedor.innerHTML = '<p class="mb-0">El carrito está vacío.</p>';
     resumen.innerHTML = "";
     return;
   }
 
-  contenedor.innerHTML = "";
   carrito.forEach(function (producto) {
     var articulo = document.createElement("article");
     articulo.className = "cart-item";
@@ -143,6 +159,7 @@ document.addEventListener("DOMContentLoaded", function () {
       window.location.href = "login.html";
       return;
     }
+    document.getElementById("checkout-button").addEventListener("click", finalizarCompra);
     mostrarCarrito();
   }
 });
